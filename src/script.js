@@ -21,7 +21,7 @@ const PROJECT_DETAILS = {
       'Interactive Streamlit interface for managing active donations efficiently',
     ],
     tech: 'Python · Streamlit · MySQL',
-    githubUrl: 'https://github.com/AbirKorashi',
+    githubUrl: 'https://github.com/AbirKorashi/Nutriink',
   },
   'career-copilot': {
     category: 'AI & Data Application',
@@ -36,7 +36,7 @@ const PROJECT_DETAILS = {
       'Accessible web application interface powered by Streamlit',
     ],
     tech: 'Python · Scikit-learn · SQLite · Streamlit',
-    githubUrl: 'https://github.com/AbirKorashi',
+    githubUrl: 'https://github.com/AbirKorashi/AI-LAB-CAREER-COPILOT-LAB',
   },
   'canteen-vendor': {
     category: 'Product Design & Workflow',
@@ -51,7 +51,22 @@ const PROJECT_DETAILS = {
       'Sprint backlog organization and task tracking managed in Jira',
     ],
     tech: 'Figma · Jira',
-    githubUrl: '',
+    githubUrl: 'https://github.com/AbirKorashi/Sad-lab',
+  },
+  'habit-tracker': {
+    category: 'Web Application',
+    title: 'Habit Challenge Tracker — Daily Goal & Streak Web App',
+    overview:
+      'A responsive web application for creating habit challenges, checking off daily milestones, and tracking consistency streaks over time.',
+    problem:
+      'Helps users stay accountable to multi-day habit challenges with structured daily progress tracking and visual completion feedback.',
+    features: [
+      'Interactive habit challenge setup and daily check-off tracking',
+      'Streak and milestone progress visualization across challenge timelines',
+      'Clean responsive web interface designed for daily desktop and mobile use',
+    ],
+    tech: 'HTML · CSS · JavaScript',
+    githubUrl: 'https://github.com/AbirKorashi/Habbit-Challange-Tracker',
   },
 };
 
